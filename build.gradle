@@ -50,7 +50,7 @@ dependencies {
     compileOnly "de.bottlecaps.rr:rr-lib:$rrVersion"
 
     implementation 'net.sf.saxon:Saxon-HE:13.1'
-    implementation 'org.xmlresolver:xmlresolver:6.1.1'
+    implementation 'org.xmlresolver:xmlresolver:6.2.1'
     implementation 'commons-io:commons-io:2.22.0'
 }
 
